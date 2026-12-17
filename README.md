@@ -1,13 +1,17 @@
 # MÓ FITA! • Uma história de pai para filho
 
 <!-- build:start -->
-## 🎮 Build atual · v0.210.0
+## 🎮 Build atual · v0.211.0 · O livro das mudanças
 
-**[Jogar no navegador](https://juca-fm-estudio-godot.kiltonfernandes.chatgpt.site/?build=210)** · **[Windows · página de download](https://juca-fm-estudio-godot.kiltonfernandes.chatgpt.site/?review=210#windows)** · [Review da sprint 210](https://juca-fm-estudio-godot.kiltonfernandes.chatgpt.site/?review=210)
+**Download** · O binário ainda não está no GitHub.
 
-Entre as rádios da Paulista e o Porão de Fradique, 25 endereços ganharam usos e interiores próprios. Em Oscar Freire, o caminho público vai até a curadoria mesmo sem credenciamento.
+Em Pinheiros, abra o **Livro de mudanças** na quadra 90. Depois que um comércio trocar de dono, escolha **Localizar antigo dono** para reencontrá-lo. Na Faria Lima, os escritórios abrem às 8h e fecham às 19h, quando o salão de duelos da quadra 92 abre as portas. O salão fecha às 23h.
 
-Os links abrem o Estúdio e podem exigir acesso à conta.
+**Controles** · Pressione **T** para abrir o mapa, **6** para Pinheiros ou **5** para Faria Lima. Em **Endereços**, escolha a quadra. Use **E** para seguir e entrar. Na rua, **H** adianta uma hora.
+
+**Testes da sprint 211** · Passaram 12 suítes do Godot e 14 testes JavaScript. A equipe conferiu 18 portas, os trajetos de 14 histórias e os horários de abertura e fechamento. No Godot, uma troca simulada identificou o antigo dono pelo nome e pelo marcador no mapa. Na prévia 2D do Chrome, a equipe abriu o livro e o salão.
+
+**Limitações** · Os horários são provisórios e o mapa simplifica a posição das portas. A equipe conferiu o pacote localmente. Ainda faltam o teste em uma máquina Windows, a validação do WebGL 2 e a verificação do download autenticado em produção.
 <!-- build:end -->
 
 MÓ FITA! Uma história de pai para filho é um simulador de vida e um deck builder de fitas em São Paulo. A câmera vê as ruas de cima, em pixel art. O jogador cria o filho adulto e começa no apartamento que divide apenas com o pai, com pouco dinheiro, um Walkman especial e 20 fitas para a primeira batalha.
