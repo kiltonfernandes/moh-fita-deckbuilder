@@ -14,6 +14,12 @@ MÓ FITA! Uma história de pai para filho é um simulador de vida e um deck buil
 
 [Visão do jogo](docs/wiki/visao.md) · [Campanha](docs/wiki/campanha.md) · [Mapa](docs/wiki/mapa.md) · [Combate](docs/wiki/combate.md) · [Papo](docs/wiki/papo.md)
 
+## Primeiro passeio pela Paulista
+
+T abre o mapa. Selecione 2, 3 ou 4. Em Endereços, use as setas e Ver o local. Escolha Seguir a pé e interaja com E ao chegar.
+
+[Ver controles, testes e limitações da v0.210.0](docs/sprints/210.md)
+
 ## Produção
 
 [Quadro de 344 cards](docs/backlog.md) · [Histórico de sprints](docs/sprints.md) · [Estúdio](https://juca-fm-estudio-godot.kiltonfernandes.chatgpt.site)
