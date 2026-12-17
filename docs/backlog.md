@@ -1,6 +1,6 @@
 # Quadro de produção
 
-[Início](../README.md) · Revisão 917
+[Início](../README.md) · Revisão 926
 
 | ID | Card | Área | Sprint | Estado | Prioridade | Horas | Prazo |
 |---|---|---|---|---|---|---|---|
@@ -67,12 +67,12 @@
 | 64 | Escrever o final alternativo | Narrativa | 96 | Concluído | Alta | 6 |  |
 | 65 | Voltar ao mundo após os créditos | Godot | 99 | Concluído | Média | 6 |  |
 | 66 | Detalhar Higienópolis-Mackenzie | Mundo | 208 | Concluído | Média | 8 |  |
-| 67 | Detalhar Pinheiros | Mundo | 211 | Em andamento | Média | 10 |  |
+| 67 | Detalhar Pinheiros | Mundo | 211 | Concluído | Média | 10 |  |
 | 68 | Detalhar Paulista | Mundo | 210 | Concluído | Média | 8 |  |
 | 69 | Detalhar Oscar Freire | Mundo | 210 | Concluído | Média | 8 |  |
 | 70 | Detalhar Fradique Coutinho | Mundo | 210 | Concluído | Média | 8 |  |
-| 71 | Detalhar Faria Lima | Mundo | 211 | Em andamento | Média | 8 |  |
-| 72 | Detalhar Butantã | Mundo | 0 | Backlog | Média | 10 |  |
+| 71 | Detalhar Faria Lima | Mundo | 211 | Concluído | Média | 8 |  |
+| 72 | Detalhar Butantã | Mundo | 212 | Em andamento | Média | 10 |  |
 | 73 | Planejar novas estações como expansão | Mundo | 196 | Concluído | Baixa | 8 |  |
 | 74 | Conferir os sete percursos urbanos | Testes | 0 | Backlog | Média | 10 |  |
 | 75 | Revisar o primeiro dia jogável | Produção | 0 | Backlog | Média | 4 |  |
@@ -101,7 +101,7 @@
 | 98 | Restringir ambientes privados | Gameplay | 172 | Concluído | Média | 6 |  |
 | 99 | Fixar cenários da campanha | Mundo | 91 | Concluído | Alta | 8 |  |
 | 100 | Povoar interiores conforme o relógio | Mundo | 174 | Concluído | Média | 8 |  |
-| 101 | Auditar mil endereços por semente | Testes | 0 | Backlog | Média | 12 |  |
+| 101 | Auditar mil endereços por semente | Testes | 212 | Em andamento | Média | 12 |  |
 | 102 | Comparar geração local de música | Áudio | 0 | Backlog | Média | 10 |  |
 | 103 | Revisar direitos de uso das faixas | Produção | 0 | Backlog | Média | 8 |  |
 | 104 | Produzir e vincular as 150 faixas | Áudio | 0 | Backlog | Média | 64 |  |
@@ -347,4 +347,5 @@
 | 373 | Review · Sprint 208 · Pedidos e Higienópolis | Testes | 208 | Concluído | Sem prioridade | 0 |  |
 | 374 | Review · Sprint 209 · Agenda e acordos | Testes | 209 | Concluído | Sem prioridade | 0 |  |
 | 375 | Review · Sprint 210 · Da Paulista à Fradique | Testes | 210 | Concluído | Sem prioridade | 0 |  |
-| 376 | Review · Sprint 211 · Pinheiros e Faria Lima | Testes | 211 | A fazer | Sem prioridade | 0 |  |
+| 376 | Review · Sprint 211 · Pinheiros e Faria Lima | Testes | 211 | Concluído | Sem prioridade | 0 |  |
+| 377 | Review · Sprint 212 · Butantã e auditoria dos endereços | Testes | 212 | A fazer | Sem prioridade | 0 |  |
