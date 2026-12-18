@@ -1,17 +1,17 @@
 # MÓ FITA! • Uma história de pai para filho
 
 <!-- build:start -->
-## 🎮 Build atual · v0.211.0 · O livro das mudanças
+## 🎮 Build atual · v0.212.0 · Da rádio ao subsolo
 
 **Download** · O binário ainda não está no GitHub.
 
-Em Pinheiros, abra o **Livro de mudanças** na quadra 90. Depois que um comércio trocar de dono, escolha **Localizar antigo dono** para reencontrá-lo. Na Faria Lima, os escritórios abrem às 8h e fecham às 19h, quando o salão de duelos da quadra 92 abre as portas. O salão fecha às 23h.
+No Butantã, dez endereços ligam a rádio do campus à Galeria Sete Portas. Passe pela oficina e pelo arquivo comunitário até chegar à vitrine da galeria. Ali, confira os requisitos do capítulo 6 para entrar no subsolo.
 
-**Controles** · Pressione **T** para abrir o mapa, **6** para Pinheiros ou **5** para Faria Lima. Em **Endereços**, escolha a quadra. Use **E** para seguir e entrar. Na rua, **H** adianta uma hora.
+**Controles** · Pressione **T** para abrir o mapa, selecione **7** e abra **Endereços**. Escolha **Seguir a pé**, interaja com **E** e use **Próxima parada** para percorrer o circuito.
 
-**Testes da sprint 211** · Passaram 12 suítes do Godot e 14 testes JavaScript. A equipe conferiu 18 portas, os trajetos de 14 histórias e os horários de abertura e fechamento. No Godot, uma troca simulada identificou o antigo dono pelo nome e pelo marcador no mapa. Na prévia 2D do Chrome, a equipe abriu o livro e o salão.
+**Testes da sprint 212** · Passaram 13 suítes do Godot e 14 testes JavaScript. Em duas execuções, a equipe conferiu 1.000 endereços em cada um de cinco mundos. Os dados dos 50 lotes coincidiram após a recarga em ambas as execuções. O acesso ao subsolo continuou válido após a renovação dos comércios.
 
-**Limitações** · Os horários são provisórios e o mapa simplifica a posição das portas. A equipe conferiu o pacote localmente. Ainda faltam o teste em uma máquina Windows, a validação do WebGL 2 e a verificação do download autenticado em produção.
+**Limitações** · A auditoria cobriu apenas as sementes 1, 77, 1987, 2026 e 65537. A equipe reconstruiu o pacote localmente. Ainda faltam testes em uma máquina Windows e em WebGL 2, além da verificação do download autenticado em produção.
 
 <!-- build:end -->
 
